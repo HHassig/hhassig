@@ -18,7 +18,7 @@
 
 I'm a coffee-fueled full-stack developer working at the intersection of sports, civic tech, and clean data. I like turning messy problems into simple, efficient systems — and shipping things people actually use.
 
-*   ☕ I'm currently working at <a href="https://noiselesssignals.com" target="_blank"><strong>Noiseless Signals</strong></a> and <a href="https://platoniq.net" target="_blank"><strong>Platoniq</strong></a>
+*   ☕ I'm currently working at <a href="https://ns.hassig.com" target="_blank"><strong>Noiseless Signals</strong></a> and <a href="https://platoniq.net" target="_blank"><strong>Platoniq</strong></a>
 *   📈 On the side, I run an <strong>efficiency consulting</strong> practice
 *   💸 Profiting on college basketball with <a href="https://mm.hassig.com" target="_blank"><strong>Chasing Chalk</strong></a>
 *   🤝 Helping out with <a href="https://iae-calc.hassig.com" target="_blank"><strong>iaeCalc — Icarus Project</strong></a>
